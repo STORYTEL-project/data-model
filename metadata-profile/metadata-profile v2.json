@@ -9,6 +9,7 @@
     "https://datacite-metadata-schema.readthedocs.io/en/4.7/appendices/appendix-1/resourceTypeGeneral/#audiovisual": "",
     "https://datacite-metadata-schema.readthedocs.io/en/4.7/properties/fundingreference/": "",
     "http://schema.org/keywords": "",
+    "https://dbpedia.org/ontology/activity": "",
     "http://schema.org/permissionType": "",
     "http://schema.org/ethicsPolicy": "",
     "http://schema.org/AgreeAction": ""
